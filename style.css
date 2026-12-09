@@ -10,13 +10,68 @@
 }
 
 button {
-    width: 50px;
-    border: none;
     cursor: pointer;
     background-color: transparent;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+:root {
+    --black: #16205F;
+    --yellow1: #FF9900;
+    --yellow2: #F2CB00;
+    --yellow-light: #FFF856;
+    --light: #F9F9F9;
+
 }
 
 .heading {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding-top: 4px;
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 3.6vw;
+        a {
+            display: flex;
+            align-items: center;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            color: var(--black);
+        }
+    }
+
+    .headbtns {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1.74vw;
+
+        .headbtn1 {
+            display: flex;
+            align-items: center;
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            font-style: normal;
+            color: var(--black);
+            border-radius: 8px;
+            border: 2px solid var(--black);
+            padding: 7px 21px;
+        }
+        a {
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 18px;
+            color: var(--black);
+        }
+    }
 }
