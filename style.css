@@ -84,7 +84,7 @@ header {
 
 .sec1 {
     position: relative;
-    padding-top: 30px;
+    margin-block: 30px;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -93,6 +93,7 @@ header {
         position: absolute;
         right: 57%;
         background-color: white;
+        max-height: 660px;
         display: flex;
         align-items: baseline;
         flex-direction: column;
@@ -140,5 +141,47 @@ header {
         .image {
             max-width: 1000px;
         }
+    }
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 45px;
+
+    .square {
+        padding: 5px;
+        background-color: var(--yellow-light);
+        border-radius: 12px;
+    }
+
+    .text1 {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        h3 {
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-size: 28px;
+            line-height: 36px;
+            color: var(--black);
+        }
+
+        p {
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-size: 18px;
+            color: var(--black);
+        }
+    }
+
+    .div1, 
+    .div2,
+    .div3 {
+        display: flex;
+        align-items: flex-start;
+        gap: 30px;
     }
 }
