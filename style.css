@@ -81,6 +81,11 @@ header {
             color: var(--black);
         }
     }
+
+    .menu {
+        display: none;
+        border: none;
+    }
 }
 
 .sec1 {
@@ -103,17 +108,15 @@ header {
         padding-block: 40px;
         padding-right: 70px;
 
-        h2 {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            flex-wrap: nowrap;
+        h1 {
             font-family: "Poppins", sans-serif;
             font-weight: 600;
             font-style: normal;
             font-size: 60px;
             line-height: 78px;
             color: var(--black);
+            text-wrap: balance;
+            text-wrap: pretty;
         }
 
         p {
@@ -140,7 +143,8 @@ header {
         }
 
         .image {
-            max-width: 1000px;
+            max-width: 100%;
+            height: auto;
         }
     }
 }
@@ -193,70 +197,92 @@ header {
     display: flex;
     align-items: flex-start;
     gap: 30px;
-    border-bottom: 1px solid #E1E1E1;
+    padding-top: 30px;
+    border-top: 1px solid #E1E1E1;
+}
 
-    .line1 {
-        max-width: 400px;
+.line1 {
+    max-width: 400px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.mainlist li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.secondlist li {
+    list-style: none;
+    margin-bottom: 3px;
+}
+
+
+.end {
+    .followus {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid #E1E1E1;
+
+
+        .icons {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        p {
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            color: var(--black);
+            margin: 0;
+        }
+    }
+
+    p {
+        margin-block: 30px;
         font-family: "Poppins", sans-serif;
         font-weight: 400;
         font-size: 18px;
         color: var(--black);
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 30px;
-
-        .mainlist li {
-            list-style: none;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-
-        .secondlist li {
-            list-style: none;
-            margin-bottom: 3px;
-        }
-
-        .followus {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 20px;
-
-            .icons {
-                display: flex;
-                align-items: center;
-                gap: 25px;
-                margin-bottom: 30px;
-            }
-        }
     }
+}
 
-    .line2 {
-        width: 100%;
-        display: flex;
-        align-items: first baseline;
-        padding-top: 15px;
-        justify-content: space-between;
+.line2 {
+    width: 100%;
+    display: flex;
+    align-items: first baseline;
+    padding-top: 15px;
+    justify-content: space-between;
 
-        .order {
-            h3 {
-                font-family: "Poppins", sans-serif;
-                font-weight: 600;
-                font-size: 22px;
-                color: var(--black);
-            }
+    .order {
+        h3 {
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-size: 22px;
+            color: var(--black);
+        }
 
-            li {
-                list-style: none;
-                font-family: "Poppins", sans-serif;
-                font-weight: 400;
-                font-size: 18px;
-                margin-block: 25px;
-                color: var(--black);
-            }
+        li {
+            list-style: none;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-size: 18px;
+            margin-block: 25px;
+            color: var(--black);
         }
     }
 }
@@ -267,4 +293,99 @@ header {
     font-weight: 400;
     font-size: 18px;
     color: var(--black);
+}
+
+@media (max-width: 410px) {
+    .container {
+        padding-inline: 20px;
+    }
+
+    .heading {
+
+        .headbtns,
+        nav {
+            display: none;
+        }
+
+        .menu {
+            display: block;
+        }
+    }
+
+    .sec1 {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 35px;
+
+        .text {
+            position: unset;
+            padding: 0;
+
+            h1 {
+                font-size: 36px;
+                line-height: 46px;
+            }
+
+            .textbtn {
+                width: 100%;
+                padding-inline: 0;
+                justify-content: center;
+            }
+        }
+
+    }
+
+    .parent {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+
+        .square {
+            margin: 0 auto;
+        }
+
+        .text1 {
+            justify-content: center;
+
+            h3 {
+
+                text-align: left;
+            }
+
+            p {
+                text-align: left;
+            }
+        }
+
+        .div1,
+        .div2,
+        .div3 {
+            flex-direction: column;
+        }
+    }
+
+    .info {
+        flex-direction: column;
+
+        .line2 {
+            flex-direction: column;
+            margin-bottom: 90px;
+        }
+
+        border: none;
+    }
+
+    .end {
+        .followus {
+            border: none;
+            padding-bottom: 0;
+            .icons {
+                width: 100%;
+                gap: unset;
+                justify-content: space-between;
+                img {
+                    width: 47px;
+                }
+            }
+        }
+    }
 }
