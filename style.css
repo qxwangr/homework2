@@ -368,7 +368,8 @@ header {
 
         .line2 {
             flex-direction: column;
-            margin-bottom: 90px;
+            gap: 50px;
+            margin-bottom: 0px;
         }
 
         border: none;
