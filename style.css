@@ -6,7 +6,7 @@
 
 .container {
     margin: 0 auto;
-    max-width: 1400px;
+    max-width: 1200px;
 }
 
 button {
@@ -36,6 +36,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-top: 4px;
 
     nav {
         display: flex;
@@ -84,7 +85,7 @@ header {
 
 .sec1 {
     position: relative;
-    margin-block: 30px;
+    margin-top: 30px;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -149,6 +150,7 @@ header {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(1, 1fr);
     gap: 45px;
+    margin-block: 150px;
 
     .square {
         padding: 5px;
@@ -161,6 +163,7 @@ header {
         flex-direction: column;
         align-items: flex-start;
         gap: 15px;
+
         h3 {
             font-family: "Poppins", sans-serif;
             font-weight: 600;
@@ -177,11 +180,91 @@ header {
         }
     }
 
-    .div1, 
+    .div1,
     .div2,
     .div3 {
         display: flex;
         align-items: flex-start;
         gap: 30px;
     }
+}
+
+.info {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    border-bottom: 1px solid #E1E1E1;
+
+    .line1 {
+        max-width: 400px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        color: var(--black);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+
+        .mainlist li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .secondlist li {
+            list-style: none;
+            margin-bottom: 3px;
+        }
+
+        .followus {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+
+            .icons {
+                display: flex;
+                align-items: center;
+                gap: 25px;
+                margin-bottom: 30px;
+            }
+        }
+    }
+
+    .line2 {
+        width: 100%;
+        display: flex;
+        align-items: first baseline;
+        padding-top: 15px;
+        justify-content: space-between;
+
+        .order {
+            h3 {
+                font-family: "Poppins", sans-serif;
+                font-weight: 600;
+                font-size: 22px;
+                color: var(--black);
+            }
+
+            li {
+                list-style: none;
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-size: 18px;
+                margin-block: 25px;
+                color: var(--black);
+            }
+        }
+    }
+}
+
+.end {
+    margin-top: 30px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--black);
 }
