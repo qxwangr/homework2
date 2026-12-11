@@ -37,6 +37,9 @@ header {
     justify-content: space-between;
     align-items: center;
     padding-top: 4px;
+    a > img {
+        width: 140px;
+    }
 
     nav {
         display: flex;
